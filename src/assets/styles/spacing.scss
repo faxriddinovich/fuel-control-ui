@@ -1,0 +1,157 @@
+@use "variable";
+
+//Image
+.img-fluid {
+  max-width: 100%;
+  object-fit: cover;
+
+  &.h-100 {
+    height: 100%;
+  }
+}
+
+//Link and button
+a {
+  color: variable.$body;
+  transition: color 0.25s;
+
+  &:hover {
+    color: variable.$success;
+  }
+
+  &.ant-btn {
+    color: variable.$primary;
+  }
+
+  &.ant-btn-primary,
+  &.ant-btn-success {
+    color: #ffffff;
+  }
+}
+
+// Spacing
+@each $key, $size in variable.$sizes {
+  .m-#{$key} {
+    margin: $size !important;
+  }
+
+  .ml-#{$key} {
+    margin-left: $size !important;
+  }
+
+  .mr-#{$key} {
+    margin-right: $size !important;
+  }
+
+  .mt-#{$key} {
+    margin-top: $size !important;
+  }
+
+  .mb-#{$key} {
+    margin-bottom: $size !important;
+  }
+
+  .mx-#{$key} {
+    margin-left: $size !important;
+    margin-right: $size !important;
+  }
+
+  .my-#{$key} {
+    margin-top: $size !important;
+    margin-bottom: $size !important;
+  }
+
+  .p-#{$key} {
+    padding: $size !important;
+  }
+
+  .pl-#{$key} {
+    padding-left: $size !important;
+  }
+
+  .pr-#{$key} {
+    padding-right: $size !important;
+  }
+
+  .pt-#{$key} {
+    padding-top: $size !important;
+  }
+
+  .pb-#{$key} {
+    padding-bottom: $size !important;
+  }
+
+  .px-#{$key} {
+    padding-left: $size !important;
+    padding-right: $size !important;
+  }
+
+  .py-#{$key} {
+    padding-top: $size !important;
+    padding-bottom: $size !important;
+  }
+}
+
+@mixin spacing($mSize) {
+  @each $key, $size in variable.$sizes {
+    .m-#{$mSize}-#{$key} {
+      margin: $size !important;
+    }
+
+    .ml-#{$mSize}-#{$key} {
+      margin-left: $size !important;
+    }
+
+    .mr-#{$mSize}-#{$key} {
+      margin-right: $size !important;
+    }
+
+    .mt-#{$mSize}-#{$key} {
+      margin-top: $size !important;
+    }
+
+    .mb-#{$mSize}-#{$key} {
+      margin-bottom: $size !important;
+    }
+
+    .mx-#{$mSize}-#{$key} {
+      margin-left: $size !important;
+      margin-right: $size !important;
+    }
+
+    .my-#{$mSize}-#{$key} {
+      margin-top: $size !important;
+      margin-bottom: $size !important;
+    }
+
+    .p-#{$mSize}-#{$key} {
+      padding: $size !important;
+    }
+
+    .pl-#{$mSize}-#{$key} {
+      padding-left: $size !important;
+    }
+
+    .pr-#{$mSize}-#{$key} {
+      padding-right: $size !important;
+    }
+
+    .pt-#{$mSize}-#{$key} {
+      padding-top: $size !important;
+    }
+
+    .pb-#{$mSize}-#{$key} {
+      padding-bottom: $size !important;
+    }
+
+    .px-#{$mSize}-#{$key} {
+      padding-left: $size !important;
+      padding-right: $size !important;
+    }
+
+    .py-#{$mSize}-#{$key} {
+      padding-top: $size !important;
+      padding-bottom: $size !important;
+    }
+  }
+}

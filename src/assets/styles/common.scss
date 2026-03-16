@@ -1,0 +1,57 @@
+@use "@/assets/styles/variable";
+.circle-btn.ant-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  margin-inline: .25rem;
+  height: 36px;
+  min-width: 36px;
+  box-shadow: none;
+  border-radius: 12px;
+  &:hover{
+    background-color: variable.$silver;
+  }
+  &-sm{
+    height: 28px;
+    min-width: 28px;
+    border-radius: 10px;
+  }
+  &-default{
+    color: variable.$muted;
+  }
+  &-dangerous{
+    color: #ffffff;
+  }
+}
+button {
+  &[disabled] {
+    background-color: white !important;
+  }
+}
+
+button[success] {
+  &:hover {
+    color: variable.$success !important;
+    border-color: variable.$hover-success !important;
+  }
+  &.ant-btn-primary {
+    background-color: variable.$success;
+    border-color: variable.$success;
+    &[disabled],
+    &:hover {
+      color: variable.$white !important;
+      background-color: variable.$hover-success !important;
+      border-color: variable.$hover-success !important;
+    }
+  }
+}
+button.ant-btn-primary {
+  //&:hover {
+  //}
+  &[disabled] {
+    color: variable.$silver !important;
+    background-color: variable.$hover-primary !important;
+    border-color: variable.$hover-primary !important;
+  }
+}

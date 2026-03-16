@@ -1,0 +1,45 @@
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: rgba(255,255,255,0.9);
+  --primary: #2f4ab6;
+  --red: #FF3B30;
+  --green: #34C759;
+  --yellow: #FFA500;
+  --muted: #899499;
+}
+
+.dark {
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: rgba(255,255,255,0.9);
+  --primary: rgba(255,255,255,0.06);
+  --red: #FF3B30;
+  --green: #34C759;
+  --yellow: #FFA500;
+  --muted: #899499;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-red: var(--red);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
+  --color-muted: var(--muted);
+}
+
+body{
+  background-color: #F9F9F9;
+}
+.overflow-sticky{
+  position: sticky;
+  z-index: 99;
+}
+.overflow-sticky-top{
+  top: 0;
+}
